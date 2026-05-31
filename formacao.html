@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>João Victor Sales — Formação</title>
+    <meta name="description" content="Formação acadêmica, experiência, competências, cursos e idiomas de João Victor Sales.">
+    <meta name="author" content="João Victor Sales da Silva">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/estilo.css">
+</head>
+<body>
+
+    <!-- menu -->
+    <header class="cabecalho">
+        <nav class="navbar">
+            <a href="index.html" class="logo">joão victor<span>.</span></a>
+            <ul class="menu" id="menu">
+                <li><a href="index.html">sobre</a></li>
+                <li><a href="formacao.html" class="ativo">formação</a></li>
+                <li><a href="portfolio.html">portfólio</a></li>
+                <li><a href="contato.html">contato</a></li>
+            </ul>
+            <div class="nav-acoes">
+                <button class="tema-btn" id="temaBtn" aria-label="Alternar tema">tema</button>
+                <button class="menu-btn" id="menuBtn" aria-label="Abrir menu">
+                    <span></span><span></span><span></span>
+                </button>
+            </div>
+        </nav>
+    </header>
+
+    <!-- titulo da pagina -->
+    <section class="cabecalho-pagina">
+        <div class="container">
+            <p class="rotulo">formação</p>
+            <h1>Formação &amp; Experiência</h1>
+            <p>Trajetória acadêmica, profissional e de aprendizado contínuo.</p>
+        </div>
+    </section>
+
+    <main>
+        <!-- faculdade -->
+        <section class="secao container aparecer">
+            <h2 class="titulo">Formação acadêmica</h2>
+            <div class="entrada">
+                <div class="entrada-data">Conclusão: Jun/2031</div>
+                <div class="entrada-corpo">
+                    <h3>Bacharelado em Engenharia de Software</h3>
+                    <p class="entrada-local">UNINTER — Centro Universitário Internacional · Fortaleza, CE</p>
+                    <ul>
+                        <li>Foco em Algoritmos e Estruturas de Dados, Engenharia de Software, Design Patterns e Clean Code.</li>
+                        <li>Estudos em Banco de Dados, Modelagem Relacional, Normalização e SQL Avançado.</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <!-- experiencia (cada bloco = um emprego) -->
+        <section class="secao container aparecer">
+            <h2 class="titulo">Experiência profissional</h2>
+
+            <div class="entrada">
+                <div class="entrada-data">Mai/2026 — atual</div>
+                <div class="entrada-corpo">
+                    <h3>Estagiário em Desenvolvimento de Software e IA</h3>
+                    <p class="entrada-local">Hiwis · Remoto</p>
+                    <ul>
+                        <li>Desenvolvimento e evolução de aplicações web, APIs e sistemas orientados a dados para empresas clientes.</li>
+                        <li>Aplicação web para acompanhamento operacional da montagem de estandes em eventos, com atualização em tempo real.</li>
+                        <li>Pipeline de ingestão de dados em larga escala (~2 milhões de registros) em PostgreSQL.</li>
+                        <li>Modelagem de APIs REST com KPIs, rankings, alertas, paginação, filtros e autenticação JWT.</li>
+                        <li>Otimização de consultas SQL com indexação, cache em memória e auditoria de qualidade dos dados.</li>
+                        <li>Testes automatizados com Jest cobrindo autenticação, autorização, cache e cenários de erro.</li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="entrada">
+                <div class="entrada-data">Abr/2025 — Ago/2025</div>
+                <div class="entrada-corpo">
+                    <h3>Desenvolvedor Front-end Freelancer</h3>
+                    <p class="entrada-local">Freelance · Remoto</p>
+                    <ul>
+                        <li>Interfaces web responsivas para clientes, do levantamento de requisitos à entrega incremental.</li>
+                        <li>Refatoração de código legado para melhorar desempenho e manutenibilidade.</li>
+                        <li>Comunicação direta com clientes para alinhamento de requisitos e acompanhamento das entregas.</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <!-- skills -->
+        <section class="secao container aparecer">
+            <h2 class="titulo">Competências técnicas</h2>
+            <div class="skills-grid">
+                <div class="skill-bloco">
+                    <h3>linguagens</h3>
+                    <ul class="chips">
+                        <li>Java 17</li><li>Python</li><li>JavaScript</li><li>TypeScript</li>
+                    </ul>
+                </div>
+                <div class="skill-bloco">
+                    <h3>frameworks</h3>
+                    <ul class="chips">
+                        <li>Spring Boot</li><li>Spring Data JPA</li><li>Spring Security</li>
+                        <li>Spring Cloud</li><li>React</li><li>Angular</li>
+                    </ul>
+                </div>
+                <div class="skill-bloco">
+                    <h3>banco de dados</h3>
+                    <ul class="chips">
+                        <li>PostgreSQL</li><li>MySQL</li><li>MongoDB</li><li>SQL</li>
+                    </ul>
+                </div>
+                <div class="skill-bloco">
+                    <h3>backend &amp; apis</h3>
+                    <ul class="chips">
+                        <li>REST</li><li>JWT</li><li>OAuth2</li><li>OpenFeign</li>
+                    </ul>
+                </div>
+                <div class="skill-bloco">
+                    <h3>devops</h3>
+                    <ul class="chips">
+                        <li>Git</li><li>GitHub</li><li>Docker</li><li>CI/CD</li>
+                    </ul>
+                </div>
+                <div class="skill-bloco">
+                    <h3>testes &amp; práticas</h3>
+                    <ul class="chips">
+                        <li>JUnit 5</li><li>Mockito</li><li>Jest</li><li>Design Patterns</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <!-- cursos -->
+        <section class="secao container aparecer">
+            <h2 class="titulo">Formação complementar</h2>
+            <ul class="linhas">
+                <li class="linha">
+                    <span class="linha-nome">Java e Spring Boot <span>· Javanauta</span></span>
+                    <span class="linha-status">em andamento</span>
+                </li>
+                <li class="linha">
+                    <span class="linha-nome">React e Angular <span>· Javanauta</span></span>
+                    <span class="linha-status">em andamento</span>
+                </li>
+                <li class="linha">
+                    <span class="linha-nome">Banco de Dados <span>· Javanauta</span></span>
+                    <span class="linha-status ok">concluído</span>
+                </li>
+                <li class="linha">
+                    <span class="linha-nome">Metodologias Ágeis <span>· Javanauta</span></span>
+                    <span class="linha-status ok">concluído</span>
+                </li>
+            </ul>
+        </section>
+
+        <!-- idiomas -->
+        <section class="secao container aparecer">
+            <h2 class="titulo">Idiomas</h2>
+            <ul class="linhas">
+                <li class="linha">
+                    <span class="linha-nome">Português</span>
+                    <span class="linha-status">nativo</span>
+                </li>
+                <li class="linha">
+                    <span class="linha-nome">Inglês</span>
+                    <span class="linha-status">intermediário · leitura técnica</span>
+                </li>
+                <li class="linha">
+                    <span class="linha-nome">Espanhol</span>
+                    <span class="linha-status">básico</span>
+                </li>
+            </ul>
+        </section>
+    </main>
+
+    <footer class="rodape">
+        <div class="container">
+            <p>
+                <a href="https://github.com/vsalescode" target="_blank" rel="noopener">github</a> ·
+                <a href="https://linkedin.com/in/vsalescode" target="_blank" rel="noopener">linkedin</a> ·
+                <a href="mailto:vsalescode@gmail.com">vsalescode@gmail.com</a>
+            </p>
+            <p>© <span id="ano"></span> João Victor Sales da Silva</p>
+        </div>
+    </footer>
+
+    <button id="voltarTopo" title="Voltar ao topo" aria-label="Voltar ao topo">↑</button>
+    <script src="js/script.js"></script>
+</body>
+</html>

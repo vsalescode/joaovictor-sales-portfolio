@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>João Victor Sales — Portfólio</title>
+    <meta name="description" content="Projetos desenvolvidos por João Victor Sales: microsserviços, APIs Java/Spring e mais.">
+    <meta name="author" content="João Victor Sales da Silva">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/estilo.css">
+</head>
+<body>
+
+    <!-- menu -->
+    <header class="cabecalho">
+        <nav class="navbar">
+            <a href="index.html" class="logo">joão victor<span>.</span></a>
+            <ul class="menu" id="menu">
+                <li><a href="index.html">sobre</a></li>
+                <li><a href="formacao.html">formação</a></li>
+                <li><a href="portfolio.html" class="ativo">portfólio</a></li>
+                <li><a href="contato.html">contato</a></li>
+            </ul>
+            <div class="nav-acoes">
+                <button class="tema-btn" id="temaBtn" aria-label="Alternar tema">tema</button>
+                <button class="menu-btn" id="menuBtn" aria-label="Abrir menu">
+                    <span></span><span></span><span></span>
+                </button>
+            </div>
+        </nav>
+    </header>
+
+    <!-- titulo da pagina -->
+    <section class="cabecalho-pagina">
+        <div class="container">
+            <p class="rotulo">portfólio</p>
+            <h1>Projetos</h1>
+            <p>Alguns trabalhos que desenvolvi durante minha trajetória.</p>
+        </div>
+    </section>
+
+    <main class="container">
+        <!-- lista de projetos (cada article = um projeto, link real pro repo) -->
+        <section class="secao" style="border-top:none;">
+
+            <article class="projeto aparecer">
+                <div class="projeto-num">01</div>
+                <div>
+                    <h3>Arquitetura de Microsserviços e Agendador de Tarefas</h3>
+                    <p>
+                        Arquitetura baseada em microsserviços com foco em escalabilidade e separação de
+                        responsabilidades, persistência híbrida (PostgreSQL + MongoDB) e comunicação entre
+                        serviços com OpenFeign e documentação via Swagger.
+                    </p>
+                    <p class="stack">Java 17 · Spring Boot · PostgreSQL · MongoDB · Docker</p>
+                    <a href="https://github.com/vsalescode/bff-agendador-tarefas" target="_blank" rel="noopener" class="projeto-link">github →</a>
+                </div>
+            </article>
+
+            <article class="projeto aparecer">
+                <div class="projeto-num">02</div>
+                <div>
+                    <h3>Sistema de Gestão Hoteleira</h3>
+                    <p>
+                        API para gerenciamento de reservas, hóspedes e quartos, com validações complexas,
+                        regras de negócio bem definidas e tratamento de exceções.
+                    </p>
+                    <p class="stack">Java · Spring Data JPA</p>
+                    <a href="https://github.com/vsalescode/hotel-api" target="_blank" rel="noopener" class="projeto-link">github →</a>
+                </div>
+            </article>
+
+            <article class="projeto aparecer">
+                <div class="projeto-num">03</div>
+                <div>
+                    <h3>Sistema de Cadastro e Estruturas de Dados</h3>
+                    <p>
+                        Projeto voltado ao aprofundamento em Programação Orientada a Objetos, Collections,
+                        algoritmos e manipulação de dados.
+                    </p>
+                    <p class="stack">Java · POO · Estruturas de Dados</p>
+                    <a href="https://github.com/vsalescode/sistema-cadastro-poo-java" target="_blank" rel="noopener" class="projeto-link">github →</a>
+                </div>
+            </article>
+
+            <article class="projeto aparecer">
+                <div class="projeto-num">04</div>
+                <div>
+                    <h3>Portfólio Pessoal (versão React)</h3>
+                    <p>
+                        Versão anterior do meu portfólio profissional, publicada online, reunindo
+                        experiências, projetos e formas de contato.
+                    </p>
+                    <p class="stack">React · TypeScript · Deploy</p>
+                    <a href="https://portfolio-vsalescode.vercel.app" target="_blank" rel="noopener" class="projeto-link">acessar site →</a>
+                </div>
+            </article>
+
+            <!-- link pro perfil no fim -->
+            <div class="cta-final aparecer">
+                <p>Outros projetos e repositórios estão disponíveis no meu GitHub.</p>
+                <a href="https://github.com/vsalescode" target="_blank" rel="noopener" class="botao">github.com/vsalescode</a>
+            </div>
+        </section>
+    </main>
+
+    <footer class="rodape">
+        <div class="container">
+            <p>
+                <a href="https://github.com/vsalescode" target="_blank" rel="noopener">github</a> ·
+                <a href="https://linkedin.com/in/vsalescode" target="_blank" rel="noopener">linkedin</a> ·
+                <a href="mailto:vsalescode@gmail.com">vsalescode@gmail.com</a>
+            </p>
+            <p>© <span id="ano"></span> João Victor Sales da Silva</p>
+        </div>
+    </footer>
+
+    <button id="voltarTopo" title="Voltar ao topo" aria-label="Voltar ao topo">↑</button>
+    <script src="js/script.js"></script>
+</body>
+</html>

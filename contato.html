@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>João Victor Sales — Contato</title>
+    <meta name="description" content="Entre em contato com João Victor Sales da Silva.">
+    <meta name="author" content="João Victor Sales da Silva">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/estilo.css">
+</head>
+<body>
+
+    <!-- menu -->
+    <header class="cabecalho">
+        <nav class="navbar">
+            <a href="index.html" class="logo">joão victor<span>.</span></a>
+            <ul class="menu" id="menu">
+                <li><a href="index.html">sobre</a></li>
+                <li><a href="formacao.html">formação</a></li>
+                <li><a href="portfolio.html">portfólio</a></li>
+                <li><a href="contato.html" class="ativo">contato</a></li>
+            </ul>
+            <div class="nav-acoes">
+                <button class="tema-btn" id="temaBtn" aria-label="Alternar tema">tema</button>
+                <button class="menu-btn" id="menuBtn" aria-label="Abrir menu">
+                    <span></span><span></span><span></span>
+                </button>
+            </div>
+        </nav>
+    </header>
+
+    <!-- titulo da pagina -->
+    <section class="cabecalho-pagina">
+        <div class="container">
+            <p class="rotulo">contato</p>
+            <h1>Vamos conversar</h1>
+            <p>Preencha o formulário ou use um dos canais ao lado.</p>
+        </div>
+    </section>
+
+    <main class="container">
+        <section class="secao" style="border-top:none;">
+            <div class="contato-grid">
+
+                <!-- form: validacao e envio ficam no script.js. novalidate = desligo a validacao do navegador pra usar a minha -->
+                <form class="formulario" id="formContato" novalidate>
+                    <div class="campo">
+                        <label for="nome">nome</label>
+                        <input type="text" id="nome" name="nome" placeholder="Seu nome completo">
+                        <span class="erro" id="erroNome"></span>
+                    </div>
+                    <div class="campo">
+                        <label for="email">e-mail</label>
+                        <input type="email" id="email" name="email" placeholder="seu@email.com">
+                        <span class="erro" id="erroEmail"></span>
+                    </div>
+                    <div class="campo">
+                        <label for="mensagem">mensagem</label>
+                        <textarea id="mensagem" name="mensagem" rows="5" placeholder="Escreva sua mensagem..."></textarea>
+                        <span class="erro" id="erroMensagem"></span>
+                    </div>
+                    <button type="submit" class="botao">enviar mensagem</button>
+                </form>
+
+                <!-- outros contatos -->
+                <div>
+                    <ul class="canais">
+                        <li>
+                            <span class="rotulo-canal">e-mail</span>
+                            <a href="mailto:vsalescode@gmail.com">vsalescode@gmail.com</a>
+                        </li>
+                        <li>
+                            <span class="rotulo-canal">whatsapp / telefone</span>
+                            <a href="https://wa.me/5585994391142" target="_blank" rel="noopener">+55 (85) 99439-1142</a>
+                        </li>
+                        <li>
+                            <span class="rotulo-canal">linkedin</span>
+                            <a href="https://linkedin.com/in/vsalescode" target="_blank" rel="noopener">linkedin.com/in/vsalescode</a>
+                        </li>
+                        <li>
+                            <span class="rotulo-canal">github</span>
+                            <a href="https://github.com/vsalescode" target="_blank" rel="noopener">github.com/vsalescode</a>
+                        </li>
+                        <li>
+                            <span class="rotulo-canal">localização</span>
+                            Pacatuba, CE — Brasil
+                        </li>
+                    </ul>
+                </div>
+
+            </div>
+        </section>
+    </main>
+
+    <!-- popup que aparece depois de enviar (controlado no script.js) -->
+    <div class="modal" id="modal">
+        <div class="modal-caixa">
+            <div class="modal-check">[ ✓ ]</div>
+            <h3>Mensagem enviada</h3>
+            <p>Obrigado pelo contato. Retornarei em breve.</p>
+            <button class="botao" id="fecharModal">fechar</button>
+        </div>
+    </div>
+
+    <footer class="rodape">
+        <div class="container">
+            <p>
+                <a href="https://github.com/vsalescode" target="_blank" rel="noopener">github</a> ·
+                <a href="https://linkedin.com/in/vsalescode" target="_blank" rel="noopener">linkedin</a> ·
+                <a href="mailto:vsalescode@gmail.com">vsalescode@gmail.com</a>
+            </p>
+            <p>© <span id="ano"></span> João Victor Sales da Silva</p>
+        </div>
+    </footer>
+
+    <button id="voltarTopo" title="Voltar ao topo" aria-label="Voltar ao topo">↑</button>
+    <script src="js/script.js"></script>
+</body>
+</html>

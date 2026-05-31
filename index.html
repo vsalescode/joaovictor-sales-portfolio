@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>João Victor Sales — Sobre mim</title>
+    <meta name="description" content="Portfólio de João Victor Sales da Silva — Engenharia de Software, backend Java/Spring.">
+    <meta name="author" content="João Victor Sales da Silva">
+
+    <!-- fontes do google -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="css/estilo.css">
+</head>
+<body>
+
+    <!-- menu (mesmo em todas as paginas) -->
+    <header class="cabecalho">
+        <nav class="navbar">
+            <a href="index.html" class="logo">joão victor<span>.</span></a>
+            <ul class="menu" id="menu">
+                <li><a href="index.html" class="ativo">sobre</a></li>
+                <li><a href="formacao.html">formação</a></li>
+                <li><a href="portfolio.html">portfólio</a></li>
+                <li><a href="contato.html">contato</a></li>
+            </ul>
+            <div class="nav-acoes">
+                <button class="tema-btn" id="temaBtn" aria-label="Alternar tema">tema</button>
+                <!-- botao que vira menu no celular -->
+                <button class="menu-btn" id="menuBtn" aria-label="Abrir menu">
+                    <span></span><span></span><span></span>
+                </button>
+            </div>
+        </nav>
+    </header>
+
+    <!-- topo da pagina -->
+    <section class="hero container">
+        <div class="hero-grid">
+            <div>
+                <p class="hero-kicker">Engenharia de Software · Backend</p>
+                <h1>João Victor Sales da Silva</h1>
+                <p class="hero-sub">Estagiário em Desenvolvimento de Software e IA, com foco em Java, Spring Boot e dados.</p>
+                <p class="hero-local">Pacatuba, CE — Brasil</p>
+                <div class="hero-acoes">
+                    <a href="portfolio.html" class="botao">ver portfólio</a>
+                    <a href="contato.html" class="botao botao-secundario">contato</a>
+                </div>
+            </div>
+
+            <!-- "janela" de codigo, so visual -->
+            <div class="code-card">
+                <div class="code-top">
+                    <span></span><span></span><span></span>
+                    <em class="arquivo">perfil.js</em>
+                </div>
+<pre class="code-body"><span class="k">const</span> joaoVictor <span class="p">=</span> <span class="p">{</span>
+  cargo<span class="p">:</span> <span class="s">"Estagiário Dev &amp; IA"</span><span class="p">,</span>
+  foco<span class="p">:</span> <span class="p">[</span><span class="s">"Backend"</span><span class="p">,</span> <span class="s">"APIs"</span><span class="p">,</span> <span class="s">"Dados"</span><span class="p">]</span><span class="p">,</span>
+  stack<span class="p">:</span> <span class="p">[</span><span class="s">"Java"</span><span class="p">,</span> <span class="s">"Spring"</span><span class="p">,</span> <span class="s">"Postgres"</span><span class="p">]</span><span class="p">,</span>
+  local<span class="p">:</span> <span class="s">"Pacatuba, CE"</span>
+<span class="p">}</span><span class="p">;</span></pre>
+            </div>
+        </div>
+    </section>
+
+    <main>
+        <!-- sobre mim -->
+        <section class="secao container aparecer">
+            <p class="rotulo">sobre mim</p>
+            <h2 class="titulo">Quem sou</h2>
+            <div class="texto-corrido">
+                <p>
+                    Sou estudante de <strong>Engenharia de Software</strong> e atuo como
+                    <strong>Estagiário em Desenvolvimento de Software e IA</strong>, com experiência
+                    prática no desenvolvimento de aplicações web, APIs e processamento de dados em
+                    larga escala em sistemas usados por empresas reais.
+                </p>
+                <p>
+                    Meu foco principal é <strong>backend com Java e Spring Boot</strong>, somado a
+                    experiência com PostgreSQL, MySQL, MongoDB, React, TypeScript, testes automatizados
+                    e arquitetura orientada a APIs. Gosto de transformar problemas complexos em soluções
+                    organizadas, escaláveis e bem testadas.
+                </p>
+            </div>
+        </section>
+
+        <!-- areas que trabalho -->
+        <section class="secao container aparecer">
+            <p class="rotulo">foco</p>
+            <h2 class="titulo">Onde atuo</h2>
+            <ul class="lista-foco">
+                <li>Desenvolvimento Backend</li>
+                <li>APIs REST &amp; integrações</li>
+                <li>Banco de dados &amp; performance</li>
+                <li>Testes automatizados</li>
+                <li>Inteligência artificial aplicada</li>
+                <li>Arquitetura de software</li>
+            </ul>
+        </section>
+
+        <!-- hobbies -->
+        <section class="secao container aparecer">
+            <p class="rotulo">tempo livre</p>
+            <h2 class="titulo">Hobbies</h2>
+            <ul class="lista-foco">
+                <li>Jogar</li>
+                <li>Desenvolver projetos pessoais</li>
+                <li>Ouvir música</li>
+            </ul>
+        </section>
+    </main>
+
+    <!-- rodape -->
+    <footer class="rodape">
+        <div class="container">
+            <p>
+                <a href="https://github.com/vsalescode" target="_blank" rel="noopener">github</a> ·
+                <a href="https://linkedin.com/in/vsalescode" target="_blank" rel="noopener">linkedin</a> ·
+                <a href="mailto:vsalescode@gmail.com">vsalescode@gmail.com</a>
+            </p>
+            <p>© <span id="ano"></span> João Victor Sales da Silva</p>
+        </div>
+    </footer>
+
+    <button id="voltarTopo" title="Voltar ao topo" aria-label="Voltar ao topo">↑</button>
+    <script src="js/script.js"></script>
+</body>
+</html>
