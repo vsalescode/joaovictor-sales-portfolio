@@ -1,6 +1,6 @@
 # Portfólio Pessoal — João Victor Sales da Silva
 
-Portfólio / currículo online desenvolvido para a atividade prática de **Fundamentos da Programação Web** (UNINTER).
+Portfólio e currículo online de um desenvolvedor backend (Java, Spring Boot, Node.js e PostgreSQL), com experiência, projetos e contato. A primeira versão foi feita para a atividade prática de **Fundamentos da Programação Web** (UNINTER).
 
 Site construído com **HTML5, CSS3 e JavaScript puros** — sem nenhum framework ou biblioteca.
 
@@ -13,7 +13,7 @@ Site construído com **HTML5, CSS3 e JavaScript puros** — sem nenhum framework
 
 - **Sobre mim** (`index.html`) — apresentação, interesses e destaques.
 - **Formação** (`formacao.html`) — formação acadêmica, experiência, competências, cursos e idiomas.
-- **Portfólio** (`portfolio.html`) — projetos desenvolvidos.
+- **Portfólio** (`portfolio.html`) — projetos, com o Mini ERP em destaque.
 - **Contato** (`contato.html`) — formulário com validação em JavaScript.
 
 ## ⚙️ Funcionalidades em JavaScript

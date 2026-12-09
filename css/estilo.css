@@ -475,6 +475,36 @@ body.tema-claro .cabecalho {
 .projeto-link:hover {
     text-decoration: underline;
 }
+/* projeto principal ganha destaque */
+.projeto-destaque {
+    background-color: var(--accent-soft);
+    border: 1px solid var(--border);
+    border-radius: 10px;
+    padding: 30px 24px;
+}
+.selo {
+    display: inline-block;
+    font-family: var(--mono);
+    font-size: 12px;
+    color: var(--accent);
+    margin-bottom: 8px;
+}
+
+/* recomendacao na experiencia */
+.recomendacao {
+    margin-top: 16px;
+    padding-left: 16px;
+    border-left: 2px solid var(--accent);
+    color: var(--dim);
+    font-style: italic;
+}
+.recomendacao cite {
+    display: block;
+    margin-top: 8px;
+    font-family: var(--mono);
+    font-size: 13px;
+    font-style: normal;
+}
 
 .cta-final {
     margin-top: 44px;
@@ -679,5 +709,13 @@ body.tema-claro .cabecalho {
     }
     .lista-foco {
         grid-template-columns: 1fr;
+    }
+
+    /* no celular o numero do projeto fica em cima, liberando a largura pro texto */
+    .projeto {
+        grid-template-columns: 1fr;
+    }
+    .projeto-destaque {
+        padding: 24px 18px;
     }
 }
